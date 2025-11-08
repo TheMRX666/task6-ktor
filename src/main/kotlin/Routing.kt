@@ -12,5 +12,8 @@ fun Application.configureRouting() {
         get("/") {
             call.respondText("Hello World!")
         }
+        get("/task") {
+            call.respondText("Page 2: Task completed!")
+        }
     }
 }
